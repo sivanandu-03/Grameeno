@@ -1,0 +1,1 @@
+const OPENWEATHER_API_KEY = "eb3e00c0a170bb7bbbf40e5d2ce307cd";
